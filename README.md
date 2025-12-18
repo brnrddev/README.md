@@ -36,8 +36,7 @@ PostgreSQL |
 SQLIte3 |
 Git |
 Rust |
-C/C# |
-Typescript | React
+C/C# | React
 
 <h2 align="left">Currently working on</h2>
 
