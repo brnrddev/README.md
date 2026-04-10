@@ -21,6 +21,7 @@
 </div>
 
 Im a tech enthusiant from Brazil.  
+Passionate about micro-optimization and automation
 I like to write about things i found interesting(dev.to / medium).   
 I like to learn by doing(or trying) things.   
 
